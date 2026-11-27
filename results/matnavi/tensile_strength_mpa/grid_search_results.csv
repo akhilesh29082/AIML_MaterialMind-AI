@@ -1,0 +1,19 @@
+model,outer_fold,params,mean_inner_score,std_inner_score
+Decision Tree Regressor,0,{'model__max_depth': 3},-48.13475983861915,2.4325652454008813
+Decision Tree Regressor,0,{'model__max_depth': 6},-36.67988204424094,2.5125682816921717
+Decision Tree Regressor,0,{'model__max_depth': 10},-35.64165537488708,2.9265532260332523
+Decision Tree Regressor,1,{'model__max_depth': 3},-49.59376100889991,6.133352822127395
+Decision Tree Regressor,1,{'model__max_depth': 6},-42.24154023483291,8.05320720453517
+Decision Tree Regressor,1,{'model__max_depth': 10},-40.22338285585237,8.27219301928458
+Decision Tree Regressor,2,{'model__max_depth': 3},-48.64502295016933,4.872587932891998
+Decision Tree Regressor,2,{'model__max_depth': 6},-35.7311005165667,2.4941078241489474
+Decision Tree Regressor,2,{'model__max_depth': 10},-36.990400994669294,2.7902519543242854
+Polynomial Regression (Deg 2),0,{'model__regressor__alpha': 10},-45.01158927063158,2.831614421701236
+Polynomial Regression (Deg 2),0,{'model__regressor__alpha': 50},-44.53987453421795,1.7196976686257768
+Polynomial Regression (Deg 2),0,{'model__regressor__alpha': 100},-47.76289087665048,1.2060735492628176
+Polynomial Regression (Deg 2),1,{'model__regressor__alpha': 10},-43.4035319572053,3.2609212671974404
+Polynomial Regression (Deg 2),1,{'model__regressor__alpha': 50},-45.58175327128915,3.9033469799334637
+Polynomial Regression (Deg 2),1,{'model__regressor__alpha': 100},-50.42103131535011,3.9203406087374693
+Polynomial Regression (Deg 2),2,{'model__regressor__alpha': 10},-44.40161008290358,4.458457105668032
+Polynomial Regression (Deg 2),2,{'model__regressor__alpha': 50},-46.179751543726695,4.596847245832036
+Polynomial Regression (Deg 2),2,{'model__regressor__alpha': 100},-50.009817311656256,5.317554250344163

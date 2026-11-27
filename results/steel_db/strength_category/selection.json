@@ -1,0 +1,33 @@
+{
+  "model": "Bagging Classifier",
+  "tuned": false,
+  "params": {},
+  "features": [
+    "c",
+    "mn",
+    "si",
+    "cr",
+    "ni",
+    "mo",
+    "cu",
+    "v",
+    "al",
+    "ti",
+    "s",
+    "p",
+    "fe",
+    "co",
+    "nb",
+    "b",
+    "n",
+    "zr",
+    "total_alloying_pct",
+    "carbon_equivalent",
+    "mn_c_ratio",
+    "cr_mo_total",
+    "ni_cr_total"
+  ],
+  "score": "macro_F1",
+  "seed": 42,
+  "note": "Historical data was previously explored; revised holdout is not independent external data."
+}

@@ -1,0 +1,55 @@
+model,fold,score
+Dummy baseline,0,0.20313199105145416
+Dummy baseline,1,0.20313199105145416
+Dummy baseline,2,0.20409982174688057
+Dummy baseline,3,0.20313199105145416
+Dummy baseline,4,0.2034805890227577
+Dummy baseline,5,0.2037533512064343
+Logistic Regression,0,0.4888325847170612
+Logistic Regression,1,0.5054486293239119
+Logistic Regression,2,0.5966455742817359
+Logistic Regression,3,0.45270239146176333
+Logistic Regression,4,0.610849706668891
+Logistic Regression,5,0.5700852140818302
+Gaussian Naive Bayes,0,0.30741392655764077
+Gaussian Naive Bayes,1,0.3187818370369469
+Gaussian Naive Bayes,2,0.4336376247371012
+Gaussian Naive Bayes,3,0.23155794190638992
+Gaussian Naive Bayes,4,0.4250254894958594
+Gaussian Naive Bayes,5,0.3176310213489
+K-Nearest Neighbors (KNN),0,0.6017865058473424
+K-Nearest Neighbors (KNN),1,0.6602161586522256
+K-Nearest Neighbors (KNN),2,0.637070134754654
+K-Nearest Neighbors (KNN),3,0.5516102837531409
+K-Nearest Neighbors (KNN),4,0.6556374560257384
+K-Nearest Neighbors (KNN),5,0.6457292484738573
+Decision Tree,0,0.66706848599654
+Decision Tree,1,0.6733551696803817
+Decision Tree,2,0.6925320409500658
+Decision Tree,3,0.6221412526126047
+Decision Tree,4,0.6948020988321536
+Decision Tree,5,0.5764443586225765
+Support Vector Machine (SVM),0,0.6015160452815196
+Support Vector Machine (SVM),1,0.5328984424839347
+Support Vector Machine (SVM),2,0.6611325561961806
+Support Vector Machine (SVM),3,0.5961483332344323
+Support Vector Machine (SVM),4,0.6601331181459807
+Support Vector Machine (SVM),5,0.6886264889593542
+Bagging Classifier,0,0.6771624071247061
+Bagging Classifier,1,0.7068333076369617
+Bagging Classifier,2,0.7105941246068634
+Bagging Classifier,3,0.6396991239846813
+Bagging Classifier,4,0.6955218574088375
+Bagging Classifier,5,0.6580034156186927
+AdaBoost Classifier,0,0.6017928196571979
+AdaBoost Classifier,1,0.6945580310939304
+AdaBoost Classifier,2,0.6686152272037885
+AdaBoost Classifier,3,0.6030080090863534
+AdaBoost Classifier,4,0.6513170711029043
+AdaBoost Classifier,5,0.6821266041802109
+Stacking Classifier,0,0.640665660053644
+Stacking Classifier,1,0.6582865007691118
+Stacking Classifier,2,0.6806817989829191
+Stacking Classifier,3,0.6405176976276811
+Stacking Classifier,4,0.7138210434903866
+Stacking Classifier,5,0.61641952900115

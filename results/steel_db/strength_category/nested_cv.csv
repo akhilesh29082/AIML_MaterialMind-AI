@@ -1,0 +1,7 @@
+model,fold,tuned,untuned,params
+Bagging Classifier,0,0.6698968402515605,0.6771624071247061,"{'model__estimator__max_depth': 4, 'model__n_estimators': 50}"
+Bagging Classifier,1,0.7174213700680859,0.7068333076369617,"{'model__estimator__max_depth': 4, 'model__n_estimators': 50}"
+Bagging Classifier,2,0.700599801018211,0.7105941246068634,"{'model__estimator__max_depth': 10, 'model__n_estimators': 30}"
+Decision Tree,0,0.66706848599654,0.66706848599654,{'model__max_depth': 5}
+Decision Tree,1,0.6641942715768583,0.6733551696803817,{'model__max_depth': 3}
+Decision Tree,2,0.6430754361788845,0.6925320409500658,{'model__max_depth': 3}

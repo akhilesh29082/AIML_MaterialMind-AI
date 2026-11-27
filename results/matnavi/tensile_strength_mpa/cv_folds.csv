@@ -1,0 +1,28 @@
+model,fold,score
+Dummy baseline,0,-98.73140495867769
+Dummy baseline,1,-99.17355371900827
+Dummy baseline,2,-104.508
+Simple Linear Regression,0,-79.5827894320269
+Simple Linear Regression,1,-82.52732273238631
+Simple Linear Regression,2,-80.94614034590403
+Multiple Linear Regression,0,-47.96125866108291
+Multiple Linear Regression,1,-44.841877656497665
+Multiple Linear Regression,2,-43.913030370013715
+Polynomial Regression (Deg 2),0,-45.92698471913287
+Polynomial Regression (Deg 2),1,-41.041415093611626
+Polynomial Regression (Deg 2),2,-41.37797251996561
+Ridge Regression,0,-49.23920670676823
+Ridge Regression,1,-44.998366278351654
+Ridge Regression,2,-44.043313622524934
+Lasso Regression,0,-49.21170137140941
+Lasso Regression,1,-44.893734031258596
+Lasso Regression,2,-43.355869415922285
+Elastic Net Regression,0,-58.78276987436155
+Elastic Net Regression,1,-55.32510546113163
+Elastic Net Regression,2,-54.82149739811867
+Decision Tree Regressor,0,-36.39364861143966
+Decision Tree Regressor,1,-28.825177990054023
+Decision Tree Regressor,2,-33.27721634340004
+KNN Regressor,0,-51.6471946719857
+KNN Regressor,1,-48.73447004866547
+KNN Regressor,2,-42.29771960609456

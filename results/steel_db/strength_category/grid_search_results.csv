@@ -1,0 +1,28 @@
+model,outer_fold,params,mean_inner_score,std_inner_score
+Bagging Classifier,0,"{'model__estimator__max_depth': 4, 'model__n_estimators': 30}",0.6986324893176196,0.05973891092165137
+Bagging Classifier,0,"{'model__estimator__max_depth': 4, 'model__n_estimators': 50}",0.7004297985483089,0.05807960288666256
+Bagging Classifier,0,"{'model__estimator__max_depth': 6, 'model__n_estimators': 30}",0.6874964200592703,0.035942245697650387
+Bagging Classifier,0,"{'model__estimator__max_depth': 6, 'model__n_estimators': 50}",0.6971602430082079,0.049215328325351484
+Bagging Classifier,0,"{'model__estimator__max_depth': 10, 'model__n_estimators': 30}",0.6659714272313941,0.04260297573340082
+Bagging Classifier,0,"{'model__estimator__max_depth': 10, 'model__n_estimators': 50}",0.689264032338004,0.06689436418645514
+Bagging Classifier,1,"{'model__estimator__max_depth': 4, 'model__n_estimators': 30}",0.6250956098098407,0.02006175728519417
+Bagging Classifier,1,"{'model__estimator__max_depth': 4, 'model__n_estimators': 50}",0.6343852971933615,0.012675090532221895
+Bagging Classifier,1,"{'model__estimator__max_depth': 6, 'model__n_estimators': 30}",0.6197034007358803,0.01600234069723003
+Bagging Classifier,1,"{'model__estimator__max_depth': 6, 'model__n_estimators': 50}",0.6311690461614208,0.011454395199610029
+Bagging Classifier,1,"{'model__estimator__max_depth': 10, 'model__n_estimators': 30}",0.6216462304214927,0.0047457053835395615
+Bagging Classifier,1,"{'model__estimator__max_depth': 10, 'model__n_estimators': 50}",0.6253415297660222,0.00031341502743671115
+Bagging Classifier,2,"{'model__estimator__max_depth': 4, 'model__n_estimators': 30}",0.5918249445645608,0.05852745220818495
+Bagging Classifier,2,"{'model__estimator__max_depth': 4, 'model__n_estimators': 50}",0.5934582470055388,0.07189306574960529
+Bagging Classifier,2,"{'model__estimator__max_depth': 6, 'model__n_estimators': 30}",0.6233802933133571,0.05065414254620384
+Bagging Classifier,2,"{'model__estimator__max_depth': 6, 'model__n_estimators': 50}",0.6256409546770263,0.07216870985750395
+Bagging Classifier,2,"{'model__estimator__max_depth': 10, 'model__n_estimators': 30}",0.6420996859682929,0.08225424420504852
+Bagging Classifier,2,"{'model__estimator__max_depth': 10, 'model__n_estimators': 50}",0.6378020971264514,0.07367210257125109
+Decision Tree,0,{'model__max_depth': 3},0.6917593885662926,0.05827495957904399
+Decision Tree,0,{'model__max_depth': 5},0.7088251855536182,0.06087275654921238
+Decision Tree,0,{'model__max_depth': 9},0.7045897765705589,0.07224485068019983
+Decision Tree,1,{'model__max_depth': 3},0.6271071918831002,0.04289515179799726
+Decision Tree,1,{'model__max_depth': 5},0.6150619180581837,0.03705462841043952
+Decision Tree,1,{'model__max_depth': 9},0.61707916054639,0.023493351269669737
+Decision Tree,2,{'model__max_depth': 3},0.5910034794487541,0.06701660943043669
+Decision Tree,2,{'model__max_depth': 5},0.5765441553308337,0.028772897794463497
+Decision Tree,2,{'model__max_depth': 9},0.5631906623326564,0.011248211382825868

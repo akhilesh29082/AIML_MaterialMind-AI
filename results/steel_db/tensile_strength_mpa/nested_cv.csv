@@ -1,0 +1,7 @@
+model,fold,tuned,untuned,params
+Decision Tree Regressor,0,-137.27819074788675,-140.50059272622457,{'model__max_depth': 10}
+Decision Tree Regressor,1,-158.56244681576175,-180.1420081168927,{'model__max_depth': 10}
+Decision Tree Regressor,2,-137.77356980452845,-137.77356980452845,{'model__max_depth': 6}
+KNN Regressor,0,-145.01813080961895,-144.14314331220535,{'model__regressor__n_neighbors': 11}
+KNN Regressor,1,-160.64359233292927,-162.1282552057187,{'model__regressor__n_neighbors': 11}
+KNN Regressor,2,-174.46850228207785,-174.46850228207785,{'model__regressor__n_neighbors': 7}

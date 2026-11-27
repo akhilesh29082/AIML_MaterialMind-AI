@@ -1,0 +1,10 @@
+experiment,fold,score
+full,0,-4.183253022759335
+full,1,-4.258559619043379
+full,2,-4.157490528826187
+without_engineered,0,-4.598522872639831
+without_engineered,1,-4.404219107202092
+without_engineered,2,-4.192350015140966
+without_cr_mo,0,-4.221892096097479
+without_cr_mo,1,-4.294854294901294
+without_cr_mo,2,-4.166384147317515

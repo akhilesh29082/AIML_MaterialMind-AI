@@ -1,0 +1,9 @@
+Dataset,Model_Type,Algorithm,Test_Accuracy,Test_Precision_macro,Test_Recall_macro,Test_F1_macro,Test_ROC_AUC,Train_Accuracy,Train_F1_macro
+steel_db,Base Classifier,Logistic Regression,0.5049,0.588,0.4797,0.4935,0.7461,0.5917,0.5865
+steel_db,Base Classifier,Gaussian Naive Bayes,0.3896,0.4612,0.4082,0.3142,0.6575,0.4481,0.3809
+steel_db,Base Classifier,K-Nearest Neighbors (KNN),0.6088,0.6157,0.6287,0.6197,0.7868,0.72,0.7348
+steel_db,Base Classifier,Decision Tree,0.5666,0.5803,0.5926,0.578,0.7645,0.6925,0.7108
+steel_db,Base Classifier,Support Vector Machine (SVM),0.6218,0.6293,0.6337,0.6308,0.7965,0.7093,0.721
+steel_db,Ensemble,Bagging Classifier,0.6623,0.6682,0.6708,0.6686,0.8416,0.7349,0.7476
+steel_db,Ensemble,AdaBoost Classifier,0.6818,0.6895,0.707,0.696,0.779,0.7116,0.7251
+steel_db,Ensemble,Stacking Classifier,0.6299,0.6438,0.6528,0.6316,0.8004,0.738,0.7535

@@ -1,0 +1,83 @@
+# ==============================================================================
+# MaterialMind AI — Git Ignore Specification
+# ==============================================================================
+
+# 1. Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+src/__pycache__/
+
+# 2. Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 3. Unit test / coverage / test caches
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# 4. Environment variables & secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 5. Operating System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# 6. IDE & Local Editor caches
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 7. Temporary log & debug text files
+*.log
+debug_*.txt
+
+# 8. Temporary development & debugging screenshots / local capture scripts
+assets/debug_crop.png
+assets/port_8501_actual_user_view.png
+assets/about_architecture_diagram_rendered.png
+src/capture_about_screenshot.py
+
+# 9. Academic and Internal Development Reports (Preserved locally, excluded from Git)
+ALGORITHM_EXPLANATION.md
+FINAL_DEBUGGING_REPORT.md
+FINAL_DEPLOYMENT_READINESS_REPORT.md
+FINAL_PROJECT_REPORT.md
+LIGHT_THEME_REDESIGN_REPORT.md
+MODEL_EXPLANATION.md
+STEP_1_REPORT.md
+STEP_2_REPORT.md
+STEP_2_VALIDATION_REPORT.md
+STEP_3_REPORT.md
+UI_REDESIGN_REPORT.md
+
+# 10. Explicitly Preserved Core Application Files & Directories (Do NOT ignore)
+!README.md
+!app.py
+!ui_helpers.py
+!requirements.txt
+!data/
+!data/**
+!models/
+!models/**

@@ -1,0 +1,19 @@
+model,outer_fold,params,mean_inner_score,std_inner_score
+KNN Regressor,0,{'model__regressor__n_neighbors': 3},-4.9560844391292305,0.06223940266545974
+KNN Regressor,0,{'model__regressor__n_neighbors': 7},-4.845717491620683,0.2429790347149121
+KNN Regressor,0,{'model__regressor__n_neighbors': 11},-4.659541032576251,0.21566982310120947
+KNN Regressor,1,{'model__regressor__n_neighbors': 3},-4.923108477091799,0.7230353888636222
+KNN Regressor,1,{'model__regressor__n_neighbors': 7},-4.769071339216123,0.6106876391348441
+KNN Regressor,1,{'model__regressor__n_neighbors': 11},-4.754392279530106,0.5101984070747139
+KNN Regressor,2,{'model__regressor__n_neighbors': 3},-5.035054051238642,0.6978676697780309
+KNN Regressor,2,{'model__regressor__n_neighbors': 7},-4.977978005806734,0.4801321430017301
+KNN Regressor,2,{'model__regressor__n_neighbors': 11},-4.927406233325506,0.48567468493796634
+Decision Tree Regressor,0,{'model__max_depth': 3},-4.611536626380443,0.15996116890893
+Decision Tree Regressor,0,{'model__max_depth': 6},-4.785745550059844,0.043649811151933844
+Decision Tree Regressor,0,{'model__max_depth': 10},-4.866372720748876,0.18251762570700591
+Decision Tree Regressor,1,{'model__max_depth': 3},-4.5237041849146635,0.3230475628657258
+Decision Tree Regressor,1,{'model__max_depth': 6},-4.544510890311687,0.38092805192623286
+Decision Tree Regressor,1,{'model__max_depth': 10},-4.708572660172423,0.48109749061953455
+Decision Tree Regressor,2,{'model__max_depth': 3},-4.505184977219602,0.3482882866648156
+Decision Tree Regressor,2,{'model__max_depth': 6},-4.55420404685158,0.4045187326450862
+Decision Tree Regressor,2,{'model__max_depth': 10},-4.679889278348617,0.551558236040538

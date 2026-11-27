@@ -1,0 +1,30 @@
+{
+  "model": "Decision Tree Regressor",
+  "tuned": false,
+  "params": {},
+  "features": [
+    "c",
+    "si",
+    "mn",
+    "p",
+    "s",
+    "ni",
+    "cr",
+    "mo",
+    "cu",
+    "v",
+    "al",
+    "n",
+    "nb_ta",
+    "ceq",
+    "temperature_c",
+    "total_alloying_pct",
+    "carbon_equivalent_calc",
+    "mn_c_ratio",
+    "cr_mo_total",
+    "is_elevated_temp"
+  ],
+  "score": "negative_MAE",
+  "seed": 42,
+  "note": "Historical data was previously explored; revised holdout is not independent external data."
+}

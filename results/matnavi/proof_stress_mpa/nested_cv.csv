@@ -1,0 +1,7 @@
+model,fold,tuned,untuned,params
+Decision Tree Regressor,0,-30.296096517119242,-30.296096517119242,{'model__max_depth': 6}
+Decision Tree Regressor,1,-41.07086284927195,-36.52582020023136,{'model__max_depth': 10}
+Decision Tree Regressor,2,-32.45025555555556,-29.607306052466647,{'model__max_depth': 10}
+Polynomial Regression (Deg 2),0,-34.0195594810814,-34.0195594810814,{'model__regressor__alpha': 50}
+Polynomial Regression (Deg 2),1,-41.62771557739962,-39.09308797500242,{'model__regressor__alpha': 10}
+Polynomial Regression (Deg 2),2,-29.687594054078343,-29.687594054078343,{'model__regressor__alpha': 50}

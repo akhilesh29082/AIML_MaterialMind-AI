@@ -1,0 +1,123 @@
+actual,predicted,material
+High Strength,Medium Strength,AISI 4130H Steel
+High Strength,Medium Strength,AISI 4130H Steel
+High Strength,Medium Strength,AISI 4130H Steel
+Low Strength,Medium Strength,AISI 4130H Steel
+Low Strength,Medium Strength,AISI 4130H Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Medium Strength,High Strength,AISI 4320 Steel
+High Strength,Medium Strength,AISI 4130H Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Medium Strength,High Strength,AISI 4340 Steel
+Medium Strength,High Strength,AISI 4340 Steel
+Medium Strength,High Strength,AISI 4340H Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Low Strength,High Strength,AISI 4320 Steel
+Medium Strength,High Strength,AISI 4340 Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Low Strength,High Strength,AISI 4320 Steel
+High Strength,Medium Strength,AISI 4620 Steel
+Low Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Low Strength,Medium Strength,AISI 4620 Steel
+Low Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4320 Steel
+Low Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4340 Steel
+Low Strength,Medium Strength,AISI 4620 Steel
+High Strength,Medium Strength,AISI 4620 Steel
+High Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Low Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4820H Steel
+High Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4820H Steel
+High Strength,Medium Strength,AISI 4620 Steel
+High Strength,Medium Strength,AISI 4620 Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+Medium Strength,High Strength,AISI 4820H Steel
+High Strength,Medium Strength,AISI 5150 Steel
+High Strength,Medium Strength,AISI 5150 Steel
+High Strength,Medium Strength,AISI 5150 Steel
+High Strength,Medium Strength,AISI 8622H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+Medium Strength,High Strength,AISI 8640H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+High Strength,Medium Strength,AISI 8622H Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 86B50 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8640H Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Medium Strength,High Strength,AISI 8740 Steel
+Low Strength,Medium Strength,ASTM A285
+Low Strength,Medium Strength,ASTM A285
+Low Strength,Medium Strength,ASTM A285
+Low Strength,Medium Strength,ASTM A203 Low Alloy Steel
+Low Strength,Medium Strength,ASTM A302 Alloy Steel
+Low Strength,Medium Strength,ASTM A203 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A533 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A533 Low Alloy Steel
+Low Strength,Medium Strength,ASTM A203 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A533 Low Alloy Steel
+Low Strength,High Strength,ASTM A203 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A782 Low Alloy Steel
+Low Strength,Medium Strength,ASTM A533 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A533 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A782 Low Alloy Steel
+Low Strength,Medium Strength,ASTM A533 Low Alloy Steel
+Medium Strength,Low Strength,ASTM A782 Low Alloy Steel
+Medium Strength,Low Strength,AISI 1015 Steel
+Medium Strength,Low Strength,AISI 1020 Steel
+Low Strength,Medium Strength,AISI 1042 Steel
+Medium Strength,Low Strength,AISI 1039 Steel
+Medium Strength,Low Strength,AISI 1020 Steel
+Low Strength,Medium Strength,AISI 1050 Steel
+Low Strength,Medium Strength,AISI 1042 Steel
+Low Strength,Medium Strength,AISI 1050 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+Low Strength,Medium Strength,AISI 1050 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+Medium Strength,Low Strength,AISI 1132 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+Medium Strength,Low Strength,AISI 1132 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+Medium Strength,Low Strength,AISI 1137 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+Medium Strength,Low Strength,AISI 1132 Steel
+High Strength,Medium Strength,AISI 1095 Steel
+Medium Strength,High Strength,Latrobe NitralloyÂ® 135 Modified VAC-ARC
+Medium Strength,High Strength,Latrobe NitralloyÂ® 135 Modified VAC-ARC
+Medium Strength,High Strength,Latrobe NitralloyÂ® 135 Modified VAC-ARC
