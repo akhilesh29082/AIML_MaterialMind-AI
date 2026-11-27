@@ -4,20 +4,20 @@
 
 **An Intelligent Machine Learning System for Mechanical Property Prediction, Cost Estimation and Material Substitution in Low-Alloy Steels.**
 
-[![Python 3.14](https://img.shields.io/badge/Python-3.14-blue.svg)](https://www.python.org/)
-[![Streamlit App](https://img.shields.io/badge/Streamlit-1.67-FF4B4B.svg)](https://streamlit.io/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.9-F7931E.svg)](https://scikit-learn.org/)
+[![Python 3.13](https://img.shields.io/badge/Python-3.13-blue.svg)](https://www.python.org/)
+[![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)](https://streamlit.io/)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.8.0-F7931E.svg)](https://scikit-learn.org/)
 [![Syllabus Aligned](https://img.shields.io/badge/AIML_Syllabus-Units_2%2C3%2C4%2C5%2C6-brightgreen.svg)](#syllabus-alignment-matrix)
-[![Anti-Leakage Validated](https://img.shields.io/badge/Validation-GroupShuffleSplit-success.svg)](#anti-leakage-validation)
-[![License: Academic](https://img.shields.io/badge/License-Academic%20Use-lightgrey.svg)](#)
+[![Group-aware validation](https://img.shields.io/badge/Validation-Group--aware-success.svg)](#revised-implementation-pipeline)
+[![Academic project](https://img.shields.io/badge/Project-Academic-lightgrey.svg)](#project-overview)
 
 ---
 
 ## 📌 Project Overview
 **MaterialMind AI** is an intelligent materials informatics and decision-support machine learning system developed for a B.Tech Artificial Intelligence and Machine Learning (AIML) major project. It connects metallurgy and computer science through:
 
-1. **Mechanical Property Prediction (Unit 3, 4, 5 Syllabus):** 8 Regression algorithms predicting Tensile Strength ($R_m$), Yield Strength / Proof Stress ($R_e$), and Ductility ($A$) from chemical composition and heat treatment conditions.
-2. **Strength Tier Classification (Unit 4 & 5 Syllabus):** 8 Classifiers (5 base models + 3 ensembles) categorizing steels into Low (<600 MPa), Medium (600–950 MPa), and High ($\ge$950 MPa) strength tiers.
+1. **Mechanical Property Prediction (Unit 3, 4, 5 Syllabus):** 8 Regression algorithms predicting Tensile Strength ($R_m$), Yield Strength / Proof Stress ($R_e$), and Ductility ($A$) from chemical composition and, where supported, test temperature.
+2. **Strength Tier Classification (Unit 4 & 5 Syllabus):** 8 Classifiers (5 base models + 3 ensembles) categorizing steels into Low (<600 MPa), Medium (600 to below 950 MPa), and High ($\ge$950 MPa) strength tiers.
 3. **Unsupervised Clustering & PCA (Unit 6 Syllabus):** K-Means ($k=4$), Agglomerative Hierarchical Clustering, and Principal Component Analysis (PCA, 10 components, 86.02% cumulative variance) on 23 standardized chemical elements and metallurgical indices.
 4. **Material Substitution Engine (Unit 2 Syllabus):** Constraint Satisfaction Problem (CSP) hard filtering and multi-objective soft ranking recommending optimal structural steel substitutes.
 5. **Graph Search Demonstrator (Unit 2 Syllabus):** Classical search algorithms (**Breadth-First Search (BFS)**, **Depth-First Search (DFS)**, **A\* Heuristic Search**, and **Hill-Climbing Local Search**) traversing a 3,234-node topological material similarity network (12,103 bidirectional edges).
@@ -29,7 +29,88 @@
 
 ---
 
-## 🎓 Syllabus Alignment Matrix
+## Revised implementation pipeline
+
+The revised supervised experiment preserves the original application and algorithms while adding a reproducible evaluation workflow. See [IMPLEMENTATION_GUIDE.md](IMPLEMENTATION_GUIDE.md) for full methodology.
+
+| Stage | Implementation / evidence |
+|---|---|
+| 1. Data and EDA | Missing/duplicate checks, training-only correlation and distribution plots, EDA summaries |
+| 2. Split | Fixed material-group-disjoint holdout; stratified group split for Steel DB |
+| 3. Preprocess | Median imputation within estimators; scaling where appropriate; numerical inputs |
+| 4. Baselines | Eight classifiers and eight regression approaches, with dummy baselines and group-aware CV |
+| 5. Tuning | GridSearchCV and three-by-three nested CV for two high-ranked tunable candidates per task |
+| 6. Ablation | Remove engineered feature group or Cr+Mo feature; compare on matching folds |
+| 7. Evaluation | Frozen selected model per target; classification metrics, ROC, confusion matrix, errors and regression plots |
+| 8. Delivery | Saved models, results, permutation importance, documentation and Streamlit integration; browser verification remains required |
+
+### Dataset partitions
+
+| Dataset | Original | Excluded | Training | Holdout |
+|---|---:|---:|---:|---:|
+| Steel DB | 3,234 | 1,291 exact duplicates | 1,555 | 388 |
+| MatNavi | 915 | 1 flagged outlier | 734 | 180 |
+
+Original files and historical dashboard data are retained. See `results/` for split membership and dataset fingerprints. Material groups do not overlap across partitions.
+
+### Revised classification results
+
+The CV-selected Bagging classifier achieved the following on the designated holdout (from `final_test_metrics.json`).
+
+| Metric | Value |
+|---|---:|
+| Accuracy | 0.6856 |
+| Macro precision | 0.6962 |
+| Macro recall | 0.6961 |
+| Macro-F1 | 0.6957 |
+| ROC-AUC | 0.8716 |
+
+#### Classification cross-validation (macro-F1)
+
+| Model | Mean | Standard deviation |
+|---|---:|---:|
+| Bagging Classifier | 0.6813 | 0.0283 |
+| Stacking Classifier | 0.6584 | 0.0345 |
+| Decision Tree | 0.6544 | 0.0463 |
+| AdaBoost Classifier | 0.6502 | 0.0397 |
+| K-Nearest Neighbors (KNN) | 0.6253 | 0.0417 |
+| Support Vector Machine (SVM) | 0.6234 | 0.0573 |
+| Logistic Regression | 0.5374 | 0.0641 |
+| Gaussian Naive Bayes | 0.3390 | 0.0772 |
+| Dummy baseline | 0.2035 | 0.0004 |
+
+#### Classification ablation
+
+| Experiment | Mean macro-F1 | Change vs. full |
+|---|---:|---:|
+| full | 0.6982 | +0.0000 |
+| without cr mo | 0.7014 | +0.0032 |
+| without engineered | 0.6912 | -0.0070 |
+
+#### Revised regression results
+
+| Dataset / target | MAE | RMSE | R² |
+|---|---:|---:|---:|
+| Steel DB tensile (MPa) | 170.99 | 234.35 | 0.5447 |
+| Steel DB yield (MPa) | 164.71 | 230.81 | 0.5046 |
+| Steel DB ductility (%) | 4.61 | 5.83 | 0.3227 |
+| MatNavi tensile (MPa) | 29.69 | 42.48 | 0.8824 |
+| MatNavi proof (MPa) | 27.61 | 40.22 | 0.9083 |
+
+### Evidence and limitations
+
+- [Classification results](results/steel_db/strength_category/): model comparison, tuning, ablation, feature importance, ROC curves, confusion matrix and prediction errors.
+- [Steel DB results](results/steel_db/) and [MatNavi results](results/matnavi/): EDA, split records and per-target experiments.
+- Historical and revised scores use different partitions and duplicate treatment; they are not a controlled before/after comparison.
+- The datasets were previously explored, so the revised holdout is not independent external validation. Candidate screening precedes nested CV; nested scores are not an unbiased estimate of the entire selection procedure. SVC internal probability calibration is not group-aware.
+- Processing condition is not included in the revised numerical feature set. Ductility prediction remains comparatively weak. Permutation importance is not causal.
+- The original seven automated tests passed in the revised environment; Streamlit browser testing and live deployment still need verification.
+
+---
+
+## 🎓 Syllabus Alignment Matrix (historical evidence)
+
+The scores and test descriptions in this section are retained from the original project documentation; they are not revised-protocol results. See the revised results above for the current experiment.
 
 | Syllabus Unit | Approved Algorithm | Implementation in MaterialMind AI | Model Task | Test Performance Status |
 |---|---|---|---|---|
@@ -62,7 +143,7 @@
 
 ---
 
-## 🏆 Best Performing Models by Target
+## Historical Best Performing Models by Target
 
 | Prediction Task | Winning Model | Primary Metric | Held-Out Test Score | Why It Won (Metallurgical Explanation) |
 |---|---|---|---|---|
@@ -79,10 +160,13 @@
 ## 📂 Project Directory Structure
 
 ```
-MaterialMind-AI/
+AIML_MaterialMind-AI/
 │
 ├── app.py                     # Main Streamlit Web Application (8 Sections)
-├── requirements.txt           # Python dependency specifications
+├── requirements.txt           # Deployment dependencies
+├── requirements-evaluation.txt # Revised experiment dependencies
+├── IMPLEMENTATION_GUIDE.md     # Experimental protocol and limitations
+├── results/                    # Revised split, CV, tuning and evaluation artifacts
 ├── README.md                  # Comprehensive project documentation
 ├── .gitignore                 # GitHub exclusions (preserves models and data)
 │
@@ -119,7 +203,8 @@ MaterialMind-AI/
 │   ├── ensemble_models.py     # Bagging, AdaBoost, Stacking ensemble architectures
 │   ├── clustering_models.py   # K-Means, Agglomerative Hierarchical Clustering
 │   ├── dimensionality_reduction.py # PCA 2D projection & Scree plots
-│   ├── train_all.py           # Master ML training orchestrator
+│   ├── evaluation_pipeline.py # Revised supervised evaluation workflow
+│   ├── train_all.py           # Legacy training orchestrator
 │   ├── cost_estimation.py     # Material pricing lookup, user overrides, provenance
 │   ├── material_similarity.py # Composition & property distance, similarity graphs
 │   ├── constraint_satisfaction.py # CSP hard filtering engine & rejection logging
@@ -136,46 +221,42 @@ MaterialMind-AI/
 
 ## 🚀 How to Run the Application Locally
 
-### 1. Prerequisites & Environment Setup
-Clone the repository and install dependencies:
-```bash
-# Clone the repository
-git clone https://github.com/agarwaldevansh/MaterialMind-AI.git
-cd MaterialMind-AI
+Use Python 3.13 (the revised experiment used Python 3.13.5 and scikit-learn 1.8.0). In Windows PowerShell or the VS Code terminal:
 
-# Install dependencies
-pip install -r requirements.txt
+```powershell
+git clone https://github.com/akhilesh29082/AIML_MaterialMind-AI.git
+cd AIML_MaterialMind-AI
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r requirements-evaluation.txt
+.\.venv\Scripts\python.exe src/test_full_suite.py
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-### 2. Verify or Retrain Models (Optional)
-All 51 pre-trained model artifacts are included in the repository. To retrain all models from scratch:
-```bash
-python src/train_all.py
-```
+Open http://localhost:8501. The bundled trained models and results allow demonstration without retraining. Additional existing tests are `src/test_substitution.py` and `src/test_rejection_audit.py`.
 
-### 3. Run Automated Tests
-```bash
-# Master comprehensive test suite
-python src/test_full_suite.py
+### Reproducibility
 
-# Material substitution unit tests
-python src/test_substitution.py
+Follow [IMPLEMENTATION_GUIDE.md](IMPLEMENTATION_GUIDE.md) for the `prepare`, `develop` and `final` commands. Do not rerun or delete final holdout results to select models. The legacy `src/train_all.py` workflow regenerates historical comparisons, not the revised experiment.
 
-# CSP rejection audit log unit tests
-python src/test_rejection_audit.py
-```
+### Dataset setup
 
-### 4. Launch the Streamlit Application
-```bash
-streamlit run app.py
-```
-Open your web browser at `http://localhost:8501`.
+Keep the bundled raw and processed datasets in `data/`, the saved models in `models/`, and experiment evidence in `results/`. The revised pipeline uses the bundled feature CSVs. Check dataset redistribution permissions before publishing; the original source and supplier reference files are retained for provenance.
 
 ## Deploy to Streamlit Community Cloud
 
-1. Push the contents of `Aiml_Project` to a GitHub repository so its root contains `app.py`, `requirements.txt`, `ui_helpers.py`, and the `data/`, `models/`, `src/`, and `assets/` directories. The datasets and trained models must be included.
-2. Sign in at [share.streamlit.io](https://share.streamlit.io/) with GitHub and select **Create app**.
-3. Choose that repository and branch, set **Main file path** to `app.py`, and select Python 3.13 in the advanced settings.
-4. Deploy the app. Streamlit installs the pinned packages from `requirements.txt`; no secrets are required.
+1. From the project root, run `Copy-Item requirements-evaluation.txt requirements.txt -Force` in PowerShell to use the revised core dependency versions for deployment.
+2. Push the project to GitHub, including `app.py`, `requirements.txt`, supporting Python files, `data/`, `models/`, `assets/`, `results/` and `src/`. Exclude `.venv/`, caches and secrets.
+3. Open [Streamlit Community Cloud](https://share.streamlit.io/) and create an app.
+4. Select repository `akhilesh29082/AIML_MaterialMind-AI`, branch `main`, main file `app.py`, and Python 3.13 in advanced settings.
+5. Deploy and inspect the logs. Verify every dashboard section before sharing a live demo link.
 
-To run it locally before deploying, follow the setup above and start it with `streamlit run app.py`.
+UI dependencies in `requirements-evaluation.txt` use minimum versions and were not tested in the offline evaluation environment. The live demo URL should be added here only after successful deployment.
+
+## Academic contribution and attribution
+
+B.Tech Computer Engineering — AIML project. Akhilesh Kombe (PRN 202401040244): classification performance metrics and visualizations. Other team contributions should be confirmed by the team before publication.
+
+Original team repository: [MaterialMind-AI](https://github.com/agarwaldevansh/MaterialMind-AI). Revised submission repository: [AIML_MaterialMind-AI](https://github.com/akhilesh29082/AIML_MaterialMind-AI).
+
+This project is intended for academic demonstration and preliminary educational screening. It is not a certified engineering material selection tool.
